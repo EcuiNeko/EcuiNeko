@@ -13,8 +13,6 @@
 
 <!-- Ecui portrait: assets/ecui.png -->
 
-Accompanied by Ecui ♡
-
 > 幸字中包含￥是为什么呢，去掉一条线就会变成辛是故意的吗。
 
 在理性与感性之间漫游。喜欢探索技术，也喜欢耳机里激昂的电吉他与阅读中跳动的文字。
@@ -25,10 +23,10 @@ Accompanied by Ecui ♡
 | :--- | :--- |
 | Development | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 | Engineering | ![SOLIDWORKS](assets/badges/solidworks.svg) ![AutoCAD](https://img.shields.io/badge/AutoCAD-C92335?style=flat-square&logo=autocad&logoColor=white) ![Ansys](https://img.shields.io/badge/Ansys-C28D12?style=flat-square&logo=ansys&logoColor=white) ![MATLAB](assets/badges/matlab.svg) |
-| Android Modding | ![ADB](https://img.shields.io/badge/ADB-27865c?style=flat-square&logo=android&logoColor=white) ![Magisk](https://img.shields.io/badge/Magisk-008f80?style=flat-square&logo=magisk&logoColor=white) ![KernelSU](assets/badges/kernelsu.svg) |
+| Android Modding | ![ADB](https://img.shields.io/badge/ADB-27865c?style=flat-square&logo=android&logoColor=white) ![Magisk](https://img.shields.io/badge/Magisk-008f80?style=flat-square&logo=magisk&logoColor=white) ![KernelSU](https://img.shields.io/badge/KernelSU-7465a8?style=flat-square) |
 | Infrastructure | ![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
 | Interests | ![J-Pop](https://img.shields.io/badge/J--Pop-927bc4?style=flat-square&logo=musicbrainz&logoColor=white) ![J-Rock](https://img.shields.io/badge/J--Rock-7465a8?style=flat-square&logo=musicbrainz&logoColor=white) ![E-book](https://img.shields.io/badge/E--book-64748b?style=flat-square&logo=bookstack&logoColor=white) |
-| AI | ![ChatGPT](assets/badges/chatgpt.svg) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-5279D9?style=flat-square&logo=googlegemini&logoColor=white) ![Muse](assets/badges/muse.svg) |
+| AI | ![ChatGPT](https://img.shields.io/badge/ChatGPT-258878?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-5279D9?style=flat-square&logo=googlegemini&logoColor=white) ![Muse](https://img.shields.io/badge/Muse-927bc4?style=flat-square) |
 
 ### ✦ GitHub Activity
 
