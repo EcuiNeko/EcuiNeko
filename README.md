@@ -1,5 +1,3 @@
-<p align="center"><img src="https://raw.githubusercontent.com/EcuiNeko/EcuiNeko/16bb681e5b24661a35666a87c595e1f6ee5be631/assets/twitter_post.jpg" width="100%" alt="AI companions"/></p>
-
 <p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7465a8,50:b8a7e0,100:879fc9&height=190&section=header&text=EcuiNeko&fontSize=58&fontColor=ffffff&desc=CODE%20%C2%B7%20ENGINEERING%20%C2%B7%20MUSIC&descAlignY=58&fontAlignY=38" alt="EcuiNeko"/></p>
 
 
