@@ -26,7 +26,7 @@
 | Android Modding | ![ADB](https://img.shields.io/badge/ADB-27865c?style=flat-square&logo=android&logoColor=white) ![Magisk](https://img.shields.io/badge/Magisk-008f80?style=flat-square&logo=magisk&logoColor=white) ![KernelSU](https://img.shields.io/badge/KernelSU-7465a8?style=flat-square) |
 | Infrastructure | ![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
 | Interests | ![J-Pop](https://img.shields.io/badge/J--Pop-927bc4?style=flat-square&logo=musicbrainz&logoColor=white) ![J-Rock](https://img.shields.io/badge/J--Rock-7465a8?style=flat-square&logo=musicbrainz&logoColor=white) ![E-book](https://img.shields.io/badge/E--book-64748b?style=flat-square&logo=bookstack&logoColor=white) |
-| AI | ![ChatGPT](https://img.shields.io/badge/ChatGPT-258878?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-5279D9?style=flat-square&logo=googlegemini&logoColor=white) ![Muse](https://img.shields.io/badge/Muse-927bc4?style=flat-square) |
+| AI | ![ChatGPT](https://img.shields.io/badge/ChatGPT-258878?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-5279D9?style=flat-square&logo=googlegemini&logoColor=white) ![Muse](assets/badges/muse.svg) |
 
 ### ✦ GitHub Activity
 
