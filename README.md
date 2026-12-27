@@ -1,5 +1,6 @@
+<p align="center"><img src="assets/twitter_post.jpg" width="100%" alt="AI companions"/></p>
+
 <p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7465a8,50:b8a7e0,100:879fc9&height=190&section=header&text=EcuiNeko&fontSize=58&fontColor=ffffff&desc=CODE%20%C2%B7%20ENGINEERING%20%C2%B7%20MUSIC&descAlignY=68&fontAlignY=38" alt="EcuiNeko"/></p>
-<!-- Group artwork: assets/ai-family.jpg -->
 
 
 
@@ -11,7 +12,7 @@
 
 ### ✦ About me
 
-<!-- Ecui portrait: assets/ecui.png -->
+<img align="right" width="180" src="assets/1798359186783.png" alt="Ecui"/>
 
 > 幸字中包含￥是为什么呢，去掉一条线就会变成辛是故意的吗。
 
