@@ -1,0 +1,53 @@
+name: Profile assets
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+  push:
+    paths:
+      - '.github/workflows/profile-assets.yml'
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=%239b87c8
+            dist/snake-dark.svg?palette=github-dark&color_snake=%23c4b5fd
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate statistics
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request,html
+          user=os.environ['GITHUB_REPOSITORY_OWNER']
+          def get(path):
+              req=urllib.request.Request('https://api.github.com'+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              return json.load(urllib.request.urlopen(req))
+          profile=get('/users/'+user)
+          repos=[]
+          for page in range(1,11):
+              batch=get('/users/'+user+'/repos?per_page=100&page='+str(page))
+              repos+=batch
+              if len(batch)<100: break
+          repos=[r for r in repos if not r['fork']]
+          langs={}
+          for r in repos:
+              if r['language']: langs[r['language']]=langs.get(r['language'],0)+1
+          rows=[('Public repositories',profile['public_repos']),('Stars on own repositories',sum(r['stargazers_count'] for r in repos)),('Followers',profile['followers'])]
+          rows += [('Repository languages', ', '.join(k for k,v in sorted(langs.items(),key=lambda x:-x[1])[:5]) or 'No detected languages')]
+          body=''.join(f'<text x="24" y="{75+i*32}" fill="#ddd5ef" font-size="14">{html.escape(k)}</text><text x="320" y="{75+i*32}" fill="#b8a7e0" font-size="14">{html.escape(str(v))}</text>' for i,(k,v) in enumerate(rows))
+          open('dist/stats.svg','w').write('<svg xmlns="http://www.w3.org/2000/svg" width="700" height="210" viewBox="0 0 700 210"><rect width="700" height="210" rx="12" fill="#191827"/><g font-family="Arial,sans-serif"><text x="24" y="35" fill="#f1eaff" font-size="22">GitHub overview</text>'+body+'</g></svg>')
+          PY
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
